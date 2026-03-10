@@ -1,0 +1,258 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+    border: 0px;
+}
+
+.bg-green {
+    background-color: rgb(93, 254, 95);
+}
+
+.bg-gray {
+    background-color: rgba(220, 220, 220, 1);
+}
+
+.container {
+    /* border: 1px solid blue; */
+    /* padding-inline: 30px; */
+    height: 100%;
+}
+
+.top {
+    margin-block: 5px;
+}
+
+.top,
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid red; */
+}
+
+.top,
+.mid,
+.bottom {
+    padding-inline: 15% !important;
+    /* background-color: yellow; */
+}
+
+.top * {
+    /* border: 1px dashed pink; */
+    font-size: 20px;
+    align-items: baseline;
+}
+
+.top1 img {
+    /* border: 1px dashed red; */
+    width: 30px;
+}
+
+.top2 * {
+    background: transparent;
+    margin: 13px 5px 0px 5px;
+    font-size: 16px;
+}
+
+.top3 * {
+    background: transparent;
+    padding-inline: 5px;
+    font-size: 16px;
+    display: inline-block;
+}
+
+.top3 button:last-child {
+    border-left: 1px solid rgb(220, 220, 220);
+}
+
+.bucket {
+    position: relative;
+}
+
+.search img,
+.bucket img {
+    width: 40px;
+}
+
+.alart {
+    width: 15px;
+    height: 15px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+    top: -5px;
+    right: 2px;
+    font-size: 12px;
+    color: white;
+    padding-inline: 4px;
+}
+
+.mid {
+    border-top: 1px solid rgb(220, 220, 220);
+    font-size: 36px;
+    padding: 50px 0px 20px 0px;
+    background-color: rgb(245, 245, 245);
+}
+
+.bottom {
+    background-color: rgb(245, 245, 245);
+    height: 600px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.bottomL {
+    width: 400px;
+}
+
+.bottomL-T,
+.bottomL-B {
+    display: flex;
+    padding: 20px 10px;
+    margin-bottom: 30px;
+    background-color: white;
+    border-radius: 20px;
+    gap: 10px;
+}
+
+.bottomL-B1,
+.bottomL-T1 {
+    margin-block: auto;
+}
+
+.bottomL-B2 img,
+.bottomL-T2 img {
+    width: 40px;
+    background-color: white;
+    padding: 5px;
+    margin-block: 10px 0px;
+    border-radius: 5px;
+}
+
+.bottomL-B1 img,
+.bottomL-T1 img {
+    width: 30px;
+    border-radius: 50%;
+    border: 1px solid rgb(93, 254, 95);
+}
+
+.bottomL-T2,
+.bottomL-B2 {
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+}
+
+.bottomL-T2 {
+    background-color: lightskyblue;
+}
+
+.bottomL-T2 *,
+.bottomL-B2 * {
+    margin: 12px;
+}
+
+.bottomL-T2 P,
+.bottomL-B2 P {
+    font-size: 12px;
+}
+
+.bottomL-B2 {
+    background-color: orange;
+}
+
+.level {
+    display: flex;
+    gap: 3px;
+}
+
+.cycle {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    margin-top: 6px;
+}
+
+.bottomL-T3 *,
+.bottomL-B3 * {
+    padding-block: 8px;
+}
+
+select,
+option {
+    border-radius: 5px;
+}
+
+.bottomR {
+    width: 400px;
+    height: 300px;
+    padding: 30px;
+    background-color: rgb(245, 245, 245);
+    border: 1px solid rgb(220, 220, 220);
+    border-radius: 20px;
+}
+
+.detailR-2 img {
+    width: 25px;
+}
+
+.bottomR-subt,
+.detailR-3 {
+    display: flex;
+    justify-content: space-between;
+    /* background-color: red; */
+}
+
+.bottomR-1 h3 {
+    margin-top: 10px;
+}
+
+.detailR-head {
+    color: gray;
+    margin-top: 20px;
+}
+
+.detailR-2 {
+    margin-block: 20px;
+    border-bottom: 1px solid rgb(220, 220, 220);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0px;
+
+}
+
+input {
+    border: 1px solid rgb(220, 220, 220);
+    border-radius: 5px;
+    width: 65%;
+    padding: 0px 15px;
+}
+
+input::placeholder {
+    color: rgb(220, 220, 220);
+}
+
+.detailR-2 button {
+    background-color: white;
+    border: 1px solid rgb(93, 254, 95);
+    border-radius: 10px;
+    padding: 5px 20px;
+    color: rgb(93, 254, 95);
+}
+
+.detailR-3 h2 {
+    color: rgb(93, 254, 95);
+}
+
+.detailR-4 button {
+    width: 100%;
+    background-color: rgb(93, 254, 95);
+    padding: 8px;
+    border-radius: 10px;
+    color: navy;
+    margin-block: 15px;
+}
